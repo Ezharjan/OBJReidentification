@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Cross-Camera Object Re-Identification Pipeline"
+message: "If you use this software, please cite it using these metadata."
+type: software
+authors:
+  - given-names: Aizierjiang 
+    family-names: Aiersilan
+repository-code: "https://github.com/Ezharjan/OBJReidentification"
+license: MIT
+version: 1.0.0
+date-released: "2026-05-03"
+keywords:
+  - object re-identification
+  - multi-camera tracking
+  - cross-camera association
+  - person re-identification
+  - vehicle re-identification
+  - YOLOv8
+  - BoTSORT
+  - hierarchical clustering
+  - computer vision
+  - deep learning
+abstract: >-
+  An end-to-end pipeline for detecting, tracking, and re-identifying
+  objects (people and vehicles) as they move across multiple camera views.
+  The system performs YOLOv8x detection, BoTSORT intra-camera tracking,
+  OSNet appearance embedding extraction, and hierarchical cross-camera
+  identity stitching using a weighted affinity of appearance similarity,
+  temporal feasibility, and spatial feasibility. Evaluation uses HOTA,
+  IDF1, MOTA, Rank-1/5 accuracy, and mAP metrics.
